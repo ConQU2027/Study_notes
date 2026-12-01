@@ -1,0 +1,10 @@
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/uninstall.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/niluo_pkg_uninstall.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/niluo_node.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/test.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/edit_cache.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/rebuild_cache.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/list_install_components.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/install.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/install/local.dir
+/home/jerry/niluo_ws/build/niluo_pkg/CMakeFiles/install/strip.dir

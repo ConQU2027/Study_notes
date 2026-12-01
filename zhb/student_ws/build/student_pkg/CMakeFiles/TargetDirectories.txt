@@ -1,0 +1,10 @@
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/uninstall.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/student_pkg_uninstall.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/student_node.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/test.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/edit_cache.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/rebuild_cache.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/list_install_components.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/install.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/install/local.dir
+/home/jerry/student_ws/build/student_pkg/CMakeFiles/install/strip.dir

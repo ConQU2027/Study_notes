@@ -1,0 +1,45 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from lr_interfaces/action/MoveToPoint.action
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+
+module lr_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal" "\n"
+      "直接引用geometry_msgs类型")
+    struct MoveToPoint_Goal {
+      @verbatim (language="comment", text=
+        "目标位置 (x, y)")
+      geometry_msgs::msg::Point target_position;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct MoveToPoint_Result {
+      @verbatim (language="comment", text=
+        "最终停止的位置")
+      geometry_msgs::msg::Point final_position;
+
+      @verbatim (language="comment", text=
+        "任务总耗时 (用时间代替天数更通用)")
+      double total_time_sec;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct MoveToPoint_Feedback {
+      @verbatim (language="comment", text=
+        "实时位置 (x, y)")
+      geometry_msgs::msg::Point current_position;
+
+      @verbatim (language="comment", text=
+        "实时速度向量 (vx, vy)")
+      geometry_msgs::msg::Vector3 current_velocity;
+
+      @verbatim (language="comment", text=
+        "距离目标点的剩余距离")
+      double distance_to_target;
+    };
+  };
+};

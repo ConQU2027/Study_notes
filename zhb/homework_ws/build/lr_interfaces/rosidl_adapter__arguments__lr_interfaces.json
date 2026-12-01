@@ -1,0 +1,7 @@
+{
+  "package_name": "lr_interfaces",
+  "non_idl_tuples": [
+    "/home/jerry/homework_ws/src/lr_interfaces:srv/Climb.srv",
+    "/home/jerry/homework_ws/src/lr_interfaces:action/MoveToPoint.action"
+  ]
+}

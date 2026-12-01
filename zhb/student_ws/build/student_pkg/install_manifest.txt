@@ -1,0 +1,16 @@
+/home/jerry/student_ws/install/student_pkg/lib/student_pkg/student_node
+/home/jerry/student_ws/install/student_pkg/share/ament_index/resource_index/package_run_dependencies/student_pkg
+/home/jerry/student_ws/install/student_pkg/share/ament_index/resource_index/parent_prefix_path/student_pkg
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/environment/ament_prefix_path.sh
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/environment/ament_prefix_path.dsv
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/environment/path.sh
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/environment/path.dsv
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/local_setup.bash
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/local_setup.sh
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/local_setup.zsh
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/local_setup.dsv
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/package.dsv
+/home/jerry/student_ws/install/student_pkg/share/ament_index/resource_index/packages/student_pkg
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/cmake/student_pkgConfig.cmake
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/cmake/student_pkgConfig-version.cmake
+/home/jerry/student_ws/install/student_pkg/share/student_pkg/package.xml

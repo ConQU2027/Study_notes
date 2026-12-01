@@ -1,0 +1,295 @@
+[0.009s] Invoking command in '/home/jerry/homework_ws/build/lr_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/homework_ws/src/lr_interfaces -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/homework_ws/install/lr_interfaces
+[0.063s] -- The C compiler identification is GNU 11.4.0
+[0.113s] -- The CXX compiler identification is GNU 11.4.0
+[0.119s] -- Detecting C compiler ABI info
+[0.188s] -- Detecting C compiler ABI info - done
+[0.193s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.193s] -- Detecting C compile features
+[0.193s] -- Detecting C compile features - done
+[0.195s] -- Detecting CXX compiler ABI info
+[0.269s] -- Detecting CXX compiler ABI info - done
+[0.273s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.275s] -- Detecting CXX compile features
+[0.275s] -- Detecting CXX compile features - done
+[0.276s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.513s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.587s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.590s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.594s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.620s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.655s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.697s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.133s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.463s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.918s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.962s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.964s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.019s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.020s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.020s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.020s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.060s] -- Found PythonExtra: .so  
+[2.257s] -- Added test 'lint_cmake' to check CMake code style
+[2.257s] -- Added test 'xmllint' to check XML markup files
+[2.268s] -- Configuring done
+[2.302s] -- Generating done
+[2.311s] -- Build files have been written to: /home/jerry/homework_ws/build/lr_interfaces
+[2.320s] Invoked command in '/home/jerry/homework_ws/build/lr_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/homework_ws/src/lr_interfaces -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/homework_ws/install/lr_interfaces
+[2.322s] Invoking command in '/home/jerry/homework_ws/build/lr_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/homework_ws/build/lr_interfaces -- -j4 -l4
+[2.369s] [  2%] Generating C code for ROS interfaces
+[2.378s] [  5%] Generating C++ code for ROS interfaces
+[2.387s] [  7%] Generating Rust code for ROS interfaces
+[2.395s] [  7%] Built target ament_cmake_python_copy_lr_interfaces
+[2.665s] [  7%] Built target lr_interfaces__rs
+[2.681s] running egg_info
+[2.682s] creating lr_interfaces.egg-info
+[2.682s] writing lr_interfaces.egg-info/PKG-INFO
+[2.683s] writing dependency_links to lr_interfaces.egg-info/dependency_links.txt
+[2.684s] writing top-level names to lr_interfaces.egg-info/top_level.txt
+[2.684s] writing manifest file 'lr_interfaces.egg-info/SOURCES.txt'
+[2.690s] reading manifest file 'lr_interfaces.egg-info/SOURCES.txt'
+[2.690s] writing manifest file 'lr_interfaces.egg-info/SOURCES.txt'
+[2.734s] [  7%] Built target ament_cmake_python_build_lr_interfaces_egg
+[2.908s] [ 10%] Building C object CMakeFiles/lr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/lr_interfaces/action/detail/move_to_point__functions.c.o
+[2.910s] [ 12%] Building C object CMakeFiles/lr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/lr_interfaces/srv/detail/climb__functions.c.o
+[2.923s] [ 12%] Built target lr_interfaces__cpp
+[2.940s] [ 15%] Generating C++ type support for eProsima Fast-RTPS
+[2.956s] [ 17%] Generating C++ introspection for ROS interfaces
+[3.026s] [ 20%] Generating C++ type support dispatch for ROS interfaces
+[3.096s] [ 22%] Linking C shared library liblr_interfaces__rosidl_generator_c.so
+[3.191s] [ 22%] Built target lr_interfaces__rosidl_generator_c
+[3.202s] [ 25%] Generating C type support for eProsima Fast-RTPS
+[3.424s] [ 27%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lr_interfaces/srv/detail/climb__type_support.cpp.o
+[3.515s] [ 30%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lr_interfaces/srv/detail/dds_fastrtps/climb__type_support.cpp.o
+[3.520s] [ 32%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lr_interfaces/srv/climb__type_support.cpp.o
+[3.582s] [ 35%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lr_interfaces/srv/detail/climb__type_support_c.cpp.o
+[3.804s] [ 37%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lr_interfaces/action/move_to_point__type_support.cpp.o
+[3.838s] [ 40%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lr_interfaces/action/detail/move_to_point__type_support.cpp.o
+[3.887s] [ 42%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lr_interfaces/action/detail/move_to_point__type_support_c.cpp.o
+[3.968s] [ 45%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lr_interfaces/action/detail/dds_fastrtps/move_to_point__type_support.cpp.o
+[4.224s] [ 47%] Linking CXX shared library liblr_interfaces__rosidl_typesupport_fastrtps_c.so
+[4.368s] [ 50%] Linking CXX shared library liblr_interfaces__rosidl_typesupport_cpp.so
+[4.369s] [ 50%] Built target lr_interfaces__rosidl_typesupport_fastrtps_c
+[4.398s] [ 52%] Generating C introspection for ROS interfaces
+[4.431s] [ 52%] Built target lr_interfaces__rosidl_typesupport_cpp
+[4.456s] [ 55%] Generating C type support dispatch for ROS interfaces
+[4.456s] [ 57%] Linking CXX shared library liblr_interfaces__rosidl_typesupport_introspection_cpp.so
+[4.616s] [ 57%] Built target lr_interfaces__rosidl_typesupport_introspection_cpp
+[4.622s] [ 60%] Linking CXX shared library liblr_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[4.700s] [ 60%] Built target lr_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.806s] [ 65%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/lr_interfaces/action/move_to_point__type_support.cpp.o
+[4.806s] [ 62%] Building CXX object CMakeFiles/lr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/lr_interfaces/srv/climb__type_support.cpp.o
+[4.859s] [ 67%] Building C object CMakeFiles/lr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lr_interfaces/srv/detail/climb__type_support.c.o
+[4.862s] [ 70%] Building C object CMakeFiles/lr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lr_interfaces/action/detail/move_to_point__type_support.c.o
+[4.870s] [ 72%] Linking CXX shared library liblr_interfaces__rosidl_typesupport_c.so
+[4.919s] [ 75%] Linking C shared library liblr_interfaces__rosidl_typesupport_introspection_c.so
+[4.921s] [ 75%] Built target lr_interfaces__rosidl_typesupport_c
+[4.956s] [ 75%] Built target lr_interfaces__rosidl_typesupport_introspection_c
+[4.980s] [ 75%] Built target lr_interfaces
+[5.003s] [ 77%] Generating Python code for ROS interfaces
+[5.645s] [ 77%] Built target lr_interfaces__py
+[5.678s] [ 80%] Building C object CMakeFiles/lr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/lr_interfaces/srv/_climb_s.c.o
+[5.680s] [ 82%] Building C object CMakeFiles/lr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/lr_interfaces/action/_move_to_point_s.c.o
+[5.854s] [ 85%] Linking C shared library rosidl_generator_py/lr_interfaces/liblr_interfaces__rosidl_generator_py.so
+[5.904s] [ 85%] Built target lr_interfaces__rosidl_generator_py
+[5.930s] [ 87%] Building C object CMakeFiles/lr_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[5.934s] [ 90%] Building C object CMakeFiles/lr_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_c.c.o
+[5.939s] [ 92%] Building C object CMakeFiles/lr_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[6.046s] [ 95%] Linking C shared library rosidl_generator_py/lr_interfaces/lr_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.066s] [ 97%] Linking C shared library rosidl_generator_py/lr_interfaces/lr_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.075s] [100%] Linking C shared library rosidl_generator_py/lr_interfaces/lr_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.104s] [100%] Built target lr_interfaces__rosidl_typesupport_introspection_c__pyext
+[6.119s] [100%] Built target lr_interfaces__rosidl_typesupport_c__pyext
+[6.122s] [100%] Built target lr_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[6.133s] Invoked command in '/home/jerry/homework_ws/build/lr_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/homework_ws/build/lr_interfaces -- -j4 -l4
+[6.143s] Invoking command in '/home/jerry/homework_ws/build/lr_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/homework_ws/build/lr_interfaces
+[6.150s] -- Install configuration: ""
+[6.150s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/rosidl_interfaces/lr_interfaces
+[6.150s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces
+[6.150s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv
+[6.151s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/climb.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__struct.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__functions.c
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__functions.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/move_to_point.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__functions.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__struct.h
+[6.152s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__functions.c
+[6.153s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg
+[6.153s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_generator_c__visibility_control.h
+[6.153s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/library_path.sh
+[6.153s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/library_path.dsv
+[6.153s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_generator_c.so
+[6.153s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_generator_c.so" to ""
+[6.153s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces
+[6.153s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv
+[6.153s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail
+[6.154s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_fastrtps_c.h
+[6.154s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action
+[6.154s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail
+[6.154s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_fastrtps_c.h
+[6.156s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg
+[6.156s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.156s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_fastrtps_c.so
+[6.156s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[6.157s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces
+[6.157s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv
+[6.157s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail
+[6.157s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_introspection_c.h
+[6.157s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.c
+[6.157s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action
+[6.157s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail
+[6.157s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_introspection_c.h
+[6.157s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.c
+[6.157s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_introspection_c.so
+[6.158s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_c.so
+[6.158s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_c.so" to ""
+[6.158s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces
+[6.158s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/climb.hpp
+[6.158s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__struct.hpp
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.hpp
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__traits.hpp
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__builder.hpp
+[6.158s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/move_to_point.hpp
+[6.158s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__builder.hpp
+[6.158s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__traits.hpp
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__struct.hpp
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.hpp
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_fastrtps_cpp.hpp
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/dds_fastrtps
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/dds_fastrtps
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_fastrtps_cpp.hpp
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.159s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[6.159s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces
+[6.159s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv
+[6.160s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_introspection_cpp.hpp
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.cpp
+[6.160s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action
+[6.160s] -- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_introspection_cpp.hpp
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.cpp
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_introspection_cpp.so
+[6.160s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_cpp.so
+[6.160s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_cpp.so" to ""
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/pythonpath.sh
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/pythonpath.dsv
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[6.160s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.161s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[6.161s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces
+[6.161s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/liblr_interfaces__rosidl_generator_py.so
+[6.161s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/__init__.py
+[6.161s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv
+[6.161s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/_climb.py
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/__init__.py
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/_climb_s.c
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/__init__.py
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/_move_to_point_s.c
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/_move_to_point.py
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.162s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_c.c
+[6.208s] Listing '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces'...
+[6.208s] Compiling '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/__init__.py'...
+[6.208s] Listing '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action'...
+[6.208s] Compiling '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/__init__.py'...
+[6.208s] Compiling '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/_move_to_point.py'...
+[6.208s] Listing '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv'...
+[6.208s] Compiling '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/__init__.py'...
+[6.208s] Compiling '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/_climb.py'...
+[6.214s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.214s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.214s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.215s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.215s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.215s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.216s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_generator_py.so
+[6.216s] -- Set runtime path of "/home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_generator_py.so" to ""
+[6.216s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust
+[6.216s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/build.rs
+[6.216s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src
+[6.216s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/action.rs
+[6.216s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/srv.rs
+[6.217s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/srv
+[6.217s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/srv/rmw.rs
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/action
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/action/rmw.rs
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/lib.rs
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/Cargo.toml
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb.idl
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/action/MoveToPoint.idl
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb.srv
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb_Request.msg
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb_Response.msg
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/action/MoveToPoint.action
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/package_run_dependencies/lr_interfaces
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/parent_prefix_path/lr_interfaces
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/ament_prefix_path.sh
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/ament_prefix_path.dsv
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/path.sh
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/path.dsv
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.bash
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.sh
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.zsh
+[6.218s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.dsv
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/package.dsv
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/packages/lr_interfaces
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_cExport.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_cExport-noconfig.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cExport.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_cppExport.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.219s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[6.220s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.220s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cppExport.cmake
+[6.220s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[6.220s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_pyExport.cmake
+[6.220s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[6.220s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake-extras.cmake
+[6.220s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfacesConfig.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfacesConfig-version.cmake
+[6.221s] -- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/package.xml
+[6.222s] Invoked command in '/home/jerry/homework_ws/build/lr_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/homework_ws/build/lr_interfaces

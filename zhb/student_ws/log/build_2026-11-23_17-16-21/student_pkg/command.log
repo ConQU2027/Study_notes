@@ -1,0 +1,2 @@
+Invoking command in '/home/jerry/student_ws/build/student_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/student_ws/src/student_pkg -DCMAKE_INSTALL_PREFIX=/home/jerry/student_ws/install/student_pkg
+Invoked command in '/home/jerry/student_ws/build/student_pkg' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/student_ws/src/student_pkg -DCMAKE_INSTALL_PREFIX=/home/jerry/student_ws/install/student_pkg

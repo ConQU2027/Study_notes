@@ -1,0 +1,6 @@
+Invoking command in '/home/jerry/homework_ws/build/lr_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/homework_ws/src/lr_interfaces -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/homework_ws/install/lr_interfaces
+Invoked command in '/home/jerry/homework_ws/build/lr_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/homework_ws/src/lr_interfaces -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/homework_ws/install/lr_interfaces
+Invoking command in '/home/jerry/homework_ws/build/lr_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/homework_ws/build/lr_interfaces -- -j4 -l4
+Invoked command in '/home/jerry/homework_ws/build/lr_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/homework_ws/build/lr_interfaces -- -j4 -l4
+Invoking command in '/home/jerry/homework_ws/build/lr_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/homework_ws/build/lr_interfaces
+Invoked command in '/home/jerry/homework_ws/build/lr_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/homework_ws/build/lr_interfaces

@@ -1,0 +1,53 @@
+[0.049s] Invoking command in '/home/jerry/niluo_ws/build/niluo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/niluo_ws/src/niluo_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/niluo_ws/install/niluo_pkg
+[0.116s] -- The C compiler identification is GNU 11.4.0
+[0.171s] -- The CXX compiler identification is GNU 11.4.0
+[0.177s] -- Detecting C compiler ABI info
+[0.253s] -- Detecting C compiler ABI info - done
+[0.258s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.258s] -- Detecting C compile features
+[0.260s] -- Detecting C compile features - done
+[0.261s] -- Detecting CXX compiler ABI info
+[0.349s] -- Detecting CXX compiler ABI info - done
+[0.353s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.353s] -- Detecting CXX compile features
+[0.353s] -- Detecting CXX compile features - done
+[0.358s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.608s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.687s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[0.713s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.716s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.722s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.731s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.741s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.768s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.770s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.851s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.873s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.904s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.908s] -- Looking for pthread.h
+[0.996s] -- Looking for pthread.h - found
+[0.997s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.071s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.072s] -- Found Threads: TRUE  
+[1.111s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.187s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.187s] -- Configured cppcheck include dirs: 
+[1.187s] -- Configured cppcheck exclude dirs and/or files: 
+[1.187s] -- Added test 'lint_cmake' to check CMake code style
+[1.188s] -- Added test 'uncrustify' to check C / C++ code style
+[1.188s] -- Configured uncrustify additional arguments: 
+[1.188s] -- Added test 'xmllint' to check XML markup files
+[1.190s] -- Configuring done
+[1.200s] -- Generating done
+[1.204s] -- Build files have been written to: /home/jerry/niluo_ws/build/niluo_pkg
+[1.213s] Invoked command in '/home/jerry/niluo_ws/build/niluo_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/niluo_ws/src/niluo_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/niluo_ws/install/niluo_pkg
+[1.213s] Invoking command in '/home/jerry/niluo_ws/build/niluo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/niluo_ws/build/niluo_pkg -- -j4 -l4
+[1.273s] [ 50%] Building CXX object CMakeFiles/niluo_node.dir/src/niluo_node.cpp.o
+[7.220s] /home/jerry/niluo_ws/src/niluo_pkg/src/niluo_node.cpp:46:1: fatal error: error writing to /tmp/ccfLiYl7.s: 设备上没有空间
+[7.220s]    46 | }
+[7.220s]       | ^
+[7.220s] compilation terminated.
+[7.249s] gmake[2]: *** [CMakeFiles/niluo_node.dir/build.make:76：CMakeFiles/niluo_node.dir/src/niluo_node.cpp.o] 错误 1
+[7.250s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/niluo_node.dir/all] 错误 2
+[7.250s] gmake: *** [Makefile:146：all] 错误 2
+[7.254s] Invoked command in '/home/jerry/niluo_ws/build/niluo_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/niluo_ws/build/niluo_pkg -- -j4 -l4

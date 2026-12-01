@@ -1,0 +1,334 @@
+[0.000000] (-) TimerEvent: {}
+[0.000094] (lr_interfaces) JobQueued: {'identifier': 'lr_interfaces', 'dependencies': OrderedDict()}
+[0.000124] (morihuoshan) JobQueued: {'identifier': 'morihuoshan', 'dependencies': OrderedDict([('lr_interfaces', '/home/jerry/homework_ws/install/lr_interfaces')])}
+[0.000159] (lr_interfaces) JobStarted: {'identifier': 'lr_interfaces'}
+[0.012117] (lr_interfaces) JobProgress: {'identifier': 'lr_interfaces', 'progress': 'cmake'}
+[0.014321] (lr_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/jerry/homework_ws/src/lr_interfaces', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DCMAKE_INSTALL_PREFIX=/home/jerry/homework_ws/install/lr_interfaces'], 'cwd': '/home/jerry/homework_ws/build/lr_interfaces', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('OLDPWD', '/home/jerry/WorkBuddy/2026-11-23-17-11-59'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('TMPDIR', '/home/jerry/.tmp'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jerry/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/home/jerry/homework_ws/build/lr_interfaces'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.031432] (lr_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099249] (-) TimerEvent: {}
+[0.133804] (lr_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.137350] (lr_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.139196] (lr_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.166734] (lr_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.193674] (lr_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.199403] (-) TimerEvent: {}
+[0.226427] (lr_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.299535] (-) TimerEvent: {}
+[0.400199] (-) TimerEvent: {}
+[0.500391] (-) TimerEvent: {}
+[0.519292] (lr_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.600519] (-) TimerEvent: {}
+[0.701245] (-) TimerEvent: {}
+[0.733083] (lr_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.801405] (-) TimerEvent: {}
+[0.902260] (-) TimerEvent: {}
+[1.002433] (-) TimerEvent: {}
+[1.018998] (lr_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.039263] (lr_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.064275] (lr_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.064420] (lr_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.064455] (lr_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.102586] (-) TimerEvent: {}
+[1.174433] (lr_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.174650] (lr_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.188426] (lr_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.202755] (-) TimerEvent: {}
+[1.273687] (lr_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[1.284057] (lr_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/jerry/homework_ws/build/lr_interfaces\n'}
+[1.289609] (lr_interfaces) CommandEnded: {'returncode': 0}
+[1.290082] (lr_interfaces) JobProgress: {'identifier': 'lr_interfaces', 'progress': 'build'}
+[1.291280] (lr_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/homework_ws/build/lr_interfaces', '--', '-j4', '-l4'], 'cwd': '/home/jerry/homework_ws/build/lr_interfaces', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('OLDPWD', '/home/jerry/WorkBuddy/2026-11-23-17-11-59'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('TMPDIR', '/home/jerry/.tmp'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jerry/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/home/jerry/homework_ws/build/lr_interfaces'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.303444] (-) TimerEvent: {}
+[1.346478] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_generator_c\n'}
+[1.367991] (lr_interfaces) StdoutLine: {'line': b'[  2%] Built target lr_interfaces__cpp\n'}
+[1.368172] (lr_interfaces) StdoutLine: {'line': b'[  5%] Built target lr_interfaces__rs\n'}
+[1.374258] (lr_interfaces) StdoutLine: {'line': b'[ 15%] Built target lr_interfaces__rosidl_generator_c\n'}
+[1.389959] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_cpp\n'}
+[1.392802] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[1.392942] (lr_interfaces) StdoutLine: {'line': b'[ 15%] Built target ament_cmake_python_copy_lr_interfaces\n'}
+[1.395128] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[1.404423] (-) TimerEvent: {}
+[1.412104] (lr_interfaces) StdoutLine: {'line': b'[ 25%] Built target lr_interfaces__rosidl_typesupport_cpp\n'}
+[1.413468] (lr_interfaces) StdoutLine: {'line': b'[ 35%] Built target lr_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[1.417833] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[1.419672] (lr_interfaces) StdoutLine: {'line': b'[ 45%] Built target lr_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[1.433033] (lr_interfaces) StdoutLine: {'line': b'[ 55%] Built target lr_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[1.435624] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_introspection_c\n'}
+[1.440389] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_c\n'}
+[1.454037] (lr_interfaces) StdoutLine: {'line': b'[ 65%] Built target lr_interfaces__rosidl_typesupport_introspection_c\n'}
+[1.458726] (lr_interfaces) StdoutLine: {'line': b'[ 75%] Built target lr_interfaces__rosidl_typesupport_c\n'}
+[1.486978] (lr_interfaces) StdoutLine: {'line': b'[ 75%] Built target lr_interfaces\n'}
+[1.504604] (-) TimerEvent: {}
+[1.512691] (lr_interfaces) StdoutLine: {'line': b'[ 77%] Built target lr_interfaces__py\n'}
+[1.531777] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_generator_py\n'}
+[1.553858] (lr_interfaces) StdoutLine: {'line': b'[ 85%] Built target lr_interfaces__rosidl_generator_py\n'}
+[1.573119] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[1.573905] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[1.582484] (lr_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lr_interfaces__rosidl_typesupport_c__pyext\n'}
+[1.599435] (lr_interfaces) StdoutLine: {'line': b'[ 90%] Built target lr_interfaces__rosidl_typesupport_c__pyext\n'}
+[1.602483] (lr_interfaces) StdoutLine: {'line': b'[100%] Built target lr_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[1.602600] (lr_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[1.602665] (lr_interfaces) StdoutLine: {'line': b'[100%] Built target lr_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[1.602770] (lr_interfaces) StdoutLine: {'line': b'writing lr_interfaces.egg-info/PKG-INFO\n'}
+[1.603540] (lr_interfaces) StdoutLine: {'line': b'writing dependency_links to lr_interfaces.egg-info/dependency_links.txt\n'}
+[1.603602] (lr_interfaces) StdoutLine: {'line': b'writing top-level names to lr_interfaces.egg-info/top_level.txt\n'}
+[1.604694] (-) TimerEvent: {}
+[1.605871] (lr_interfaces) StdoutLine: {'line': b"reading manifest file 'lr_interfaces.egg-info/SOURCES.txt'\n"}
+[1.606484] (lr_interfaces) StdoutLine: {'line': b"writing manifest file 'lr_interfaces.egg-info/SOURCES.txt'\n"}
+[1.630857] (lr_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_lr_interfaces_egg\n'}
+[1.641344] (lr_interfaces) CommandEnded: {'returncode': 0}
+[1.643338] (lr_interfaces) JobProgress: {'identifier': 'lr_interfaces', 'progress': 'install'}
+[1.654424] (lr_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jerry/homework_ws/build/lr_interfaces'], 'cwd': '/home/jerry/homework_ws/build/lr_interfaces', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('OLDPWD', '/home/jerry/WorkBuddy/2026-11-23-17-11-59'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('TMPDIR', '/home/jerry/.tmp'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jerry/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/home/jerry/homework_ws/build/lr_interfaces'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.662762] (lr_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.663408] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/rosidl_interfaces/lr_interfaces\n'}
+[1.664012] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces\n'}
+[1.664664] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv\n'}
+[1.664762] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/climb.h\n'}
+[1.664942] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail\n'}
+[1.664980] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__struct.h\n'}
+[1.665009] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.h\n'}
+[1.665039] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__functions.c\n'}
+[1.665065] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__functions.h\n'}
+[1.665088] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action\n'}
+[1.665167] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/move_to_point.h\n'}
+[1.665200] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail\n'}
+[1.665365] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__functions.h\n'}
+[1.665401] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.h\n'}
+[1.665428] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__struct.h\n'}
+[1.665452] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__functions.c\n'}
+[1.665489] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg\n'}
+[1.665729] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[1.666498] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/library_path.sh\n'}
+[1.666594] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/library_path.dsv\n'}
+[1.667711] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_generator_c.so\n'}
+[1.667904] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces\n'}
+[1.667950] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv\n'}
+[1.667980] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail\n'}
+[1.668008] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_fastrtps_c.h\n'}
+[1.668032] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action\n'}
+[1.668056] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail\n'}
+[1.668120] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_fastrtps_c.h\n'}
+[1.668153] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg\n'}
+[1.668183] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[1.669852] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[1.669932] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces\n'}
+[1.669964] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv\n'}
+[1.670071] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail\n'}
+[1.670107] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_introspection_c.h\n'}
+[1.670133] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.c\n'}
+[1.670157] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action\n'}
+[1.670188] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail\n'}
+[1.670221] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_introspection_c.h\n'}
+[1.670248] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.c\n'}
+[1.670271] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg\n'}
+[1.670293] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[1.670634] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[1.671978] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_c.so\n'}
+[1.672397] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces\n'}
+[1.672570] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv\n'}
+[1.672618] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/climb.hpp\n'}
+[1.674279] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail\n'}
+[1.674327] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__struct.hpp\n'}
+[1.674444] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.hpp\n'}
+[1.674479] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__traits.hpp\n'}
+[1.674573] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__builder.hpp\n'}
+[1.674626] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action\n'}
+[1.674660] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/move_to_point.hpp\n'}
+[1.674694] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail\n'}
+[1.674725] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__builder.hpp\n'}
+[1.674755] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__traits.hpp\n'}
+[1.674782] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__struct.hpp\n'}
+[1.674805] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.hpp\n'}
+[1.674828] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg\n'}
+[1.674850] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[1.674873] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces\n'}
+[1.674896] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv\n'}
+[1.674919] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail\n'}
+[1.674941] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.674964] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/dds_fastrtps\n'}
+[1.674986] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action\n'}
+[1.675007] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail\n'}
+[1.675029] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/dds_fastrtps\n'}
+[1.675049] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.675071] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg\n'}
+[1.675095] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[1.675116] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.675138] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces\n'}
+[1.675159] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv\n'}
+[1.675180] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail\n'}
+[1.675218] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.675244] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/srv/detail/climb__type_support.cpp\n'}
+[1.675339] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action\n'}
+[1.675580] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail\n'}
+[1.675623] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.675656] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/include/lr_interfaces/lr_interfaces/action/detail/move_to_point__type_support.cpp\n'}
+[1.675683] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[1.676808] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_typesupport_cpp.so\n'}
+[1.676941] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/pythonpath.sh\n'}
+[1.676979] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/pythonpath.dsv\n'}
+[1.677406] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info\n'}
+[1.677931] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[1.678373] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[1.678993] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[1.679064] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[1.679098] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces\n'}
+[1.679317] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/liblr_interfaces__rosidl_generator_py.so\n'}
+[1.679397] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/__init__.py\n'}
+[1.679483] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv\n'}
+[1.679846] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/_climb.py\n'}
+[1.679970] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/__init__.py\n'}
+[1.680010] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv/_climb_s.c\n'}
+[1.680057] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action\n'}
+[1.680793] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/__init__.py\n'}
+[1.680968] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/_move_to_point_s.c\n'}
+[1.681012] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action/_move_to_point.py\n'}
+[1.681043] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.681085] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[1.681115] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.681145] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[1.681175] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.681218] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/_lr_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[1.704884] (-) TimerEvent: {}
+[1.712442] (lr_interfaces) StdoutLine: {'line': b"Listing '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces'...\n"}
+[1.712672] (lr_interfaces) StdoutLine: {'line': b"Compiling '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/__init__.py'...\n"}
+[1.712728] (lr_interfaces) StdoutLine: {'line': b"Listing '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/action'...\n"}
+[1.712764] (lr_interfaces) StdoutLine: {'line': b"Listing '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/srv'...\n"}
+[1.713320] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.714745] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.716238] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages/lr_interfaces/lr_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.717308] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/lib/liblr_interfaces__rosidl_generator_py.so\n'}
+[1.717541] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust\n'}
+[1.717874] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/build.rs\n'}
+[1.718039] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src\n'}
+[1.718083] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/action.rs\n'}
+[1.718112] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/srv.rs\n'}
+[1.718137] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/srv\n'}
+[1.718355] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/srv/rmw.rs\n'}
+[1.718423] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/action\n'}
+[1.719368] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/action/rmw.rs\n'}
+[1.719599] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/src/lib.rs\n'}
+[1.719650] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/rust/Cargo.toml\n'}
+[1.719806] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb.idl\n'}
+[1.719842] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/action/MoveToPoint.idl\n'}
+[1.719869] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb.srv\n'}
+[1.719895] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb_Request.msg\n'}
+[1.719919] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/srv/Climb_Response.msg\n'}
+[1.719942] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/action/MoveToPoint.action\n'}
+[1.720066] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/package_run_dependencies/lr_interfaces\n'}
+[1.720376] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/parent_prefix_path/lr_interfaces\n'}
+[1.720425] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/ament_prefix_path.sh\n'}
+[1.720461] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/ament_prefix_path.dsv\n'}
+[1.721055] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/path.sh\n'}
+[1.721103] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/environment/path.dsv\n'}
+[1.721133] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.bash\n'}
+[1.721162] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.sh\n'}
+[1.721191] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.zsh\n'}
+[1.721260] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/local_setup.dsv\n'}
+[1.721298] (lr_interfaces) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/package.dsv\n'}
+[1.721331] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/ament_index/resource_index/packages/lr_interfaces\n'}
+[1.721721] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_cExport.cmake\n'}
+[1.721766] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.722051] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.722092] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[1.722349] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.722420] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.722545] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[1.722583] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.722791] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_cppExport.cmake\n'}
+[1.723376] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.723452] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[1.723631] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.723695] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.724096] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[1.724166] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.725638] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_pyExport.cmake\n'}
+[1.725748] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/export_lr_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[1.725799] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[1.725844] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.725886] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.725927] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.725977] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.726025] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.726066] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.726107] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[1.726148] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfacesConfig.cmake\n'}
+[1.726189] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake/lr_interfacesConfig-version.cmake\n'}
+[1.726400] (lr_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/package.xml\n'}
+[1.727223] (lr_interfaces) CommandEnded: {'returncode': 0}
+[1.746568] (lr_interfaces) JobEnded: {'identifier': 'lr_interfaces', 'rc': 0}
+[1.747326] (morihuoshan) JobStarted: {'identifier': 'morihuoshan'}
+[1.755374] (morihuoshan) JobProgress: {'identifier': 'morihuoshan', 'progress': 'cmake'}
+[1.758273] (morihuoshan) Command: {'cmd': ['/usr/bin/cmake', '/home/jerry/homework_ws/src/morihuoshan', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DCMAKE_INSTALL_PREFIX=/home/jerry/homework_ws/install/morihuoshan'], 'cwd': '/home/jerry/homework_ws/build/morihuoshan', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/jerry/homework_ws/install/lr_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('OLDPWD', '/home/jerry/WorkBuddy/2026-11-23-17-11-59'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('TMPDIR', '/home/jerry/.tmp'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jerry/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/home/jerry/homework_ws/install/lr_interfaces:/opt/ros/humble'), ('PWD', '/home/jerry/homework_ws/build/morihuoshan'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/homework_ws/install/lr_interfaces:/opt/ros/humble')]), 'shell': False}
+[1.771223] (morihuoshan) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.804999] (-) TimerEvent: {}
+[1.872385] (morihuoshan) StdoutLine: {'line': b'-- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.891974] (morihuoshan) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.894266] (morihuoshan) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.898815] (morihuoshan) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.905807] (-) TimerEvent: {}
+[1.907238] (morihuoshan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.915801] (morihuoshan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.938261] (morihuoshan) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.939055] (morihuoshan) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.007352] (-) TimerEvent: {}
+[2.015373] (morihuoshan) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.049954] (morihuoshan) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[2.057966] (morihuoshan) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.21 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[2.083640] (morihuoshan) StdoutLine: {'line': b'-- Found lr_interfaces: 0.0.0 (/home/jerry/homework_ws/install/lr_interfaces/share/lr_interfaces/cmake)\n'}
+[2.100811] (morihuoshan) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.107456] (-) TimerEvent: {}
+[2.160739] (morihuoshan) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.160874] (morihuoshan) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.160910] (morihuoshan) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.161151] (morihuoshan) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.161636] (morihuoshan) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.161863] (morihuoshan) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.161912] (morihuoshan) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.163219] (morihuoshan) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.198520] (morihuoshan) StdoutLine: {'line': b'-- Generating done\n'}
+[2.207574] (-) TimerEvent: {}
+[2.208416] (morihuoshan) StdoutLine: {'line': b'-- Build files have been written to: /home/jerry/homework_ws/build/morihuoshan\n'}
+[2.218335] (morihuoshan) CommandEnded: {'returncode': 0}
+[2.218627] (morihuoshan) JobProgress: {'identifier': 'morihuoshan', 'progress': 'build'}
+[2.218644] (morihuoshan) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jerry/homework_ws/build/morihuoshan', '--', '-j4', '-l4'], 'cwd': '/home/jerry/homework_ws/build/morihuoshan', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/jerry/homework_ws/install/lr_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('OLDPWD', '/home/jerry/WorkBuddy/2026-11-23-17-11-59'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('TMPDIR', '/home/jerry/.tmp'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jerry/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/home/jerry/homework_ws/install/lr_interfaces:/opt/ros/humble'), ('PWD', '/home/jerry/homework_ws/build/morihuoshan'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/homework_ws/install/lr_interfaces:/opt/ros/humble')]), 'shell': False}
+[2.268883] (morihuoshan) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target car_service\n'}
+[2.271293] (morihuoshan) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target action_car_server\n'}
+[2.271443] (morihuoshan) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target car_client\n'}
+[2.283411] (morihuoshan) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target action_car_client\n'}
+[2.303836] (morihuoshan) StdoutLine: {'line': b'[ 33%] Built target action_car_client\n'}
+[2.305067] (morihuoshan) StdoutLine: {'line': b'[ 33%] Built target car_service\n'}
+[2.305641] (morihuoshan) StdoutLine: {'line': b'[ 50%] Built target car_client\n'}
+[2.307375] (morihuoshan) StdoutLine: {'line': b'[ 66%] Built target action_car_server\n'}
+[2.308581] (-) TimerEvent: {}
+[2.322500] (morihuoshan) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target param_car_server\n'}
+[2.322744] (morihuoshan) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target param_car_client\n'}
+[2.338947] (morihuoshan) StdoutLine: {'line': b'[100%] Built target param_car_client\n'}
+[2.339080] (morihuoshan) StdoutLine: {'line': b'[100%] Built target param_car_server\n'}
+[2.350734] (morihuoshan) CommandEnded: {'returncode': 0}
+[2.351630] (morihuoshan) JobProgress: {'identifier': 'morihuoshan', 'progress': 'install'}
+[2.351876] (morihuoshan) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jerry/homework_ws/build/morihuoshan'], 'cwd': '/home/jerry/homework_ws/build/morihuoshan', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/jerry/homework_ws/install/lr_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jerry'), ('OLDPWD', '/home/jerry/WorkBuddy/2026-11-23-17-11-59'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('TMPDIR', '/home/jerry/.tmp'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jerry/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/home/jerry/homework_ws/install/lr_interfaces:/opt/ros/humble'), ('PWD', '/home/jerry/homework_ws/build/morihuoshan'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jerry/homework_ws/install/lr_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jerry/homework_ws/install/lr_interfaces:/opt/ros/humble')]), 'shell': False}
+[2.360641] (morihuoshan) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.361629] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/lib/morihuoshan/car_service\n'}
+[2.363579] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/lib/morihuoshan/car_client\n'}
+[2.364733] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/lib/morihuoshan/action_car_server\n'}
+[2.365497] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/lib/morihuoshan/action_car_client\n'}
+[2.366523] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/lib/morihuoshan/param_car_server\n'}
+[2.367492] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/lib/morihuoshan/param_car_client\n'}
+[2.367904] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/ament_index/resource_index/package_run_dependencies/morihuoshan\n'}
+[2.368145] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/ament_index/resource_index/parent_prefix_path/morihuoshan\n'}
+[2.369172] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/environment/ament_prefix_path.sh\n'}
+[2.369262] (morihuoshan) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/environment/ament_prefix_path.dsv\n'}
+[2.369296] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/environment/path.sh\n'}
+[2.369324] (morihuoshan) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/environment/path.dsv\n'}
+[2.369354] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/local_setup.bash\n'}
+[2.369379] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/local_setup.sh\n'}
+[2.369403] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/local_setup.zsh\n'}
+[2.369426] (morihuoshan) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/local_setup.dsv\n'}
+[2.369449] (morihuoshan) StdoutLine: {'line': b'-- Installing: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/package.dsv\n'}
+[2.369688] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/ament_index/resource_index/packages/morihuoshan\n'}
+[2.370341] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/cmake/morihuoshanConfig.cmake\n'}
+[2.370419] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/cmake/morihuoshanConfig-version.cmake\n'}
+[2.370459] (morihuoshan) StdoutLine: {'line': b'-- Up-to-date: /home/jerry/homework_ws/install/morihuoshan/share/morihuoshan/package.xml\n'}
+[2.371927] (morihuoshan) CommandEnded: {'returncode': 0}
+[2.384985] (morihuoshan) JobEnded: {'identifier': 'morihuoshan', 'rc': 0}
+[2.385452] (-) EventReactorShutdown: {}

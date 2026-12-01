@@ -1,0 +1,68 @@
+[0.046s] Invoking command in '/home/jerry/niluo_ws/build/niluo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/niluo_ws/src/niluo_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/niluo_ws/install/niluo_pkg
+[0.105s] -- The C compiler identification is GNU 11.4.0
+[0.175s] -- The CXX compiler identification is GNU 11.4.0
+[0.182s] -- Detecting C compiler ABI info
+[0.259s] -- Detecting C compiler ABI info - done
+[0.265s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.265s] -- Detecting C compile features
+[0.265s] -- Detecting C compile features - done
+[0.268s] -- Detecting CXX compiler ABI info
+[0.374s] -- Detecting CXX compiler ABI info - done
+[0.380s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.380s] -- Detecting CXX compile features
+[0.383s] -- Detecting CXX compile features - done
+[0.383s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.642s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.719s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[0.747s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.749s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.756s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.762s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.772s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.798s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.799s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.890s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.911s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.945s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.948s] -- Looking for pthread.h
+[1.032s] -- Looking for pthread.h - found
+[1.033s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.111s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.112s] -- Found Threads: TRUE  
+[1.146s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.221s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.221s] -- Configured cppcheck include dirs: 
+[1.221s] -- Configured cppcheck exclude dirs and/or files: 
+[1.221s] -- Added test 'lint_cmake' to check CMake code style
+[1.225s] -- Added test 'uncrustify' to check C / C++ code style
+[1.225s] -- Configured uncrustify additional arguments: 
+[1.225s] -- Added test 'xmllint' to check XML markup files
+[1.225s] -- Configuring done
+[1.233s] -- Generating done
+[1.235s] -- Build files have been written to: /home/jerry/niluo_ws/build/niluo_pkg
+[1.244s] Invoked command in '/home/jerry/niluo_ws/build/niluo_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/niluo_ws/src/niluo_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/niluo_ws/install/niluo_pkg
+[1.245s] Invoking command in '/home/jerry/niluo_ws/build/niluo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/niluo_ws/build/niluo_pkg -- -j4 -l4
+[1.304s] [ 50%] Building CXX object CMakeFiles/niluo_node.dir/src/niluo_node.cpp.o
+[7.469s] [100%] Linking CXX executable niluo_node
+[7.850s] [100%] Built target niluo_node
+[7.862s] Invoked command in '/home/jerry/niluo_ws/build/niluo_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/niluo_ws/build/niluo_pkg -- -j4 -l4
+[7.873s] Invoking command in '/home/jerry/niluo_ws/build/niluo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/niluo_ws/build/niluo_pkg
+[7.882s] -- Install configuration: ""
+[7.883s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/lib/niluo_pkg/niluo_node
+[7.883s] -- Set runtime path of "/home/jerry/niluo_ws/install/niluo_pkg/lib/niluo_pkg/niluo_node" to ""
+[7.883s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/ament_index/resource_index/package_run_dependencies/niluo_pkg
+[7.883s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/ament_index/resource_index/parent_prefix_path/niluo_pkg
+[7.883s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/ament_prefix_path.sh
+[7.883s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/ament_prefix_path.dsv
+[7.884s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/path.sh
+[7.884s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/path.dsv
+[7.884s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.bash
+[7.884s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.sh
+[7.884s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.zsh
+[7.884s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.dsv
+[7.884s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/package.dsv
+[7.885s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/ament_index/resource_index/packages/niluo_pkg
+[7.885s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/cmake/niluo_pkgConfig.cmake
+[7.885s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/cmake/niluo_pkgConfig-version.cmake
+[7.885s] -- Installing: /home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/package.xml
+[7.887s] Invoked command in '/home/jerry/niluo_ws/build/niluo_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jerry/niluo_ws/build/niluo_pkg
