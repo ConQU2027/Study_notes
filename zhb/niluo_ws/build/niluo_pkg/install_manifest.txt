@@ -1,0 +1,16 @@
+/home/jerry/niluo_ws/install/niluo_pkg/lib/niluo_pkg/niluo_node
+/home/jerry/niluo_ws/install/niluo_pkg/share/ament_index/resource_index/package_run_dependencies/niluo_pkg
+/home/jerry/niluo_ws/install/niluo_pkg/share/ament_index/resource_index/parent_prefix_path/niluo_pkg
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/ament_prefix_path.sh
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/ament_prefix_path.dsv
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/path.sh
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/environment/path.dsv
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.bash
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.sh
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.zsh
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/local_setup.dsv
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/package.dsv
+/home/jerry/niluo_ws/install/niluo_pkg/share/ament_index/resource_index/packages/niluo_pkg
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/cmake/niluo_pkgConfig.cmake
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/cmake/niluo_pkgConfig-version.cmake
+/home/jerry/niluo_ws/install/niluo_pkg/share/niluo_pkg/package.xml

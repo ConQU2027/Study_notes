@@ -1,0 +1,53 @@
+[0.055s] Invoking command in '/home/jerry/student_ws/build/student_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/student_ws/src/student_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/student_ws/install/student_pkg
+[0.136s] -- The C compiler identification is GNU 11.4.0
+[0.199s] -- The CXX compiler identification is GNU 11.4.0
+[0.212s] -- Detecting C compiler ABI info
+[0.300s] -- Detecting C compiler ABI info - done
+[0.305s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.305s] -- Detecting C compile features
+[0.305s] -- Detecting C compile features - done
+[0.310s] -- Detecting CXX compiler ABI info
+[0.405s] -- Detecting CXX compiler ABI info - done
+[0.411s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.412s] -- Detecting CXX compile features
+[0.413s] -- Detecting CXX compile features - done
+[0.427s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.689s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.799s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[0.858s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.863s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.876s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.896s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.919s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.979s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.983s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.096s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.116s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.148s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.160s] -- Looking for pthread.h
+[1.247s] -- Looking for pthread.h - found
+[1.248s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.329s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.329s] -- Found Threads: TRUE  
+[1.407s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.496s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.496s] -- Configured cppcheck include dirs: 
+[1.496s] -- Configured cppcheck exclude dirs and/or files: 
+[1.497s] -- Added test 'lint_cmake' to check CMake code style
+[1.498s] -- Added test 'uncrustify' to check C / C++ code style
+[1.498s] -- Configured uncrustify additional arguments: 
+[1.499s] -- Added test 'xmllint' to check XML markup files
+[1.500s] -- Configuring done
+[1.511s] -- Generating done
+[1.512s] -- Build files have been written to: /home/jerry/student_ws/build/student_pkg
+[1.520s] Invoked command in '/home/jerry/student_ws/build/student_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/student_ws/src/student_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/student_ws/install/student_pkg
+[1.520s] Invoking command in '/home/jerry/student_ws/build/student_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/student_ws/build/student_pkg -- -j4 -l4
+[1.576s] [ 50%] Building CXX object CMakeFiles/student_node.dir/src/student_node.cpp.o
+[7.638s] /home/jerry/student_ws/src/student_pkg/src/student_node.cpp:46:1: fatal error: error writing to /tmp/cclRMTfN.s: 设备上没有空间
+[7.638s]    46 | }
+[7.638s]       | ^
+[7.638s] compilation terminated.
+[7.667s] gmake[2]: *** [CMakeFiles/student_node.dir/build.make:76：CMakeFiles/student_node.dir/src/student_node.cpp.o] 错误 1
+[7.667s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/student_node.dir/all] 错误 2
+[7.667s] gmake: *** [Makefile:146：all] 错误 2
+[7.670s] Invoked command in '/home/jerry/student_ws/build/student_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/student_ws/build/student_pkg -- -j4 -l4

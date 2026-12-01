@@ -1,0 +1,4 @@
+Invoking command in '/home/jerry/niluo_ws/build/niluo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/niluo_ws/src/niluo_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/niluo_ws/install/niluo_pkg
+Invoked command in '/home/jerry/niluo_ws/build/niluo_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jerry/niluo_ws/src/niluo_pkg -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/jerry/niluo_ws/install/niluo_pkg
+Invoking command in '/home/jerry/niluo_ws/build/niluo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/niluo_ws/build/niluo_pkg -- -j4 -l4
+Invoked command in '/home/jerry/niluo_ws/build/niluo_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jerry/niluo_ws/build/niluo_pkg -- -j4 -l4
